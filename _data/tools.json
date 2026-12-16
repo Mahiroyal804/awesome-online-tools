@@ -395,7 +395,15 @@
     "url": "https://homecostsguide.com/calculators/repair-or-replace-calculator/"
   },
   {
-    "category": "Developer Tools",
+    "category": "Finance Tools",
+    "description": "Live gold, silver, dollar and Bitcoin rates with 16 free calculators (tola, zakat, karat, scrap, melt value). No signup.",
+    "featured": false,
+    "name": "BullionMeter",
+    "pricing": "Free",
+    "url": "https://bullionmeter.com/"
+  },
+  {
+     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
     "name": "BestJSON",
